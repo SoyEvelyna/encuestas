@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirá el taller gratis · Plan Objetivo · EvelynA</title>
+<meta name="description" content="Grabación del taller gratuito de EvelynA: en 40 minutos transformá una meta pendiente de tu negocio en un plan de acción concreto con Plan Objetivo.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Mirá el taller gratis · Plan Objetivo">
+<meta property="og:description" content="Dejá tus datos y te mando la grabación: 40 minutos para convertir una meta pendiente de tu negocio en un plan de acción.">
+<meta property="og:image" content="https://encuestas.soyevelyna.com/img/email/taller-video.jpg">
+<link rel="icon" href="img/favicon.png">
+<style>
+:root{
+  --paper:#FAFAFA; --ink:#212121; --chrome:#FEF200; --hazard:#F03E24;
+  --signal:#50E661; --sky:#6BB1BD; --muted:#5E5E5E; --rule:#DCDCDC;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --g:clamp(20px,4vw,48px);
+  --pad:clamp(56px,7vw,96px);
+  --ease:cubic-bezier(.76,0,.24,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{color-scheme:light;scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:16px;line-height:1.55}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+b,strong{font-weight:700}
+.cond{font-weight:900;text-transform:uppercase;font-stretch:condensed;letter-spacing:-.02em;line-height:1.05}
+.cond mark{color:inherit;padding:.06em .14em .02em;margin:0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.micro{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--g)}
+.kicker{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:18px}
+.kicker img{height:15px;width:auto;position:relative;top:-1px}
+.lead{font-size:clamp(16px,1.3vw,18px);line-height:1.55;max-width:34em}
+.lead+.lead{margin-top:12px}
+
+/* Botones (como la web) */
+.btn{display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--paper);text-decoration:none;border:0;cursor:pointer;font:700 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:16px 24px;transition:background .2s}
+.btn::after{content:'→';font-size:16px;transition:transform .2s var(--ease)}
+.btn:hover{background:var(--hazard)}
+.btn:hover::after{transform:translateX(4px)}
+.btn:focus-visible{outline:3px solid var(--hazard);outline-offset:3px}
+.btn.-borde{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.-borde:hover{background:var(--ink);color:var(--paper)}
+.link{font:700 13px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+.link:hover{border-bottom-width:3px}
+
+/* Cabecera */
+.top{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--g);background:var(--chrome)}
+.top img{height:22px;width:auto}
+.top a.micro{text-decoration:none;font-weight:700}
+.top a.micro:hover{text-decoration:underline}
+
+/* 1 · Portada */
+.hero{background:var(--chrome)}
+.hero{display:grid;grid-template-columns:minmax(0,10fr) minmax(0,11fr);min-height:min(calc(100svh - 52px),860px)}
+.hero__txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,5vw,96px) clamp(28px,4.5vw,88px)}
+.hero h1{font-size:clamp(32px,4.35vw,92px);line-height:1.06;text-wrap:balance}
+.hero h1 span{display:block;text-wrap:balance}
+.hero h1 mark{background:none;color:inherit;padding:0;margin:0}
+.hero .lead{margin-top:clamp(20px,2.4vw,36px);font-size:clamp(16px,1.35vw,22px);max-width:none}
+.hero__foto{position:relative;min-height:520px}
+.hero__foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 50%}
+.hero .datos{margin-top:32px}
+.datos{border-top:1px solid var(--ink)}
+.datos div{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:12px 0;align-items:baseline;border-bottom:1px solid var(--ink)}
+.datos dt{color:#212121b0}
+.datos dd{font-weight:700;font-size:14px;line-height:1.35;text-transform:uppercase;letter-spacing:.04em}
+.hero__cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}
+.hero__cta .micro{font-weight:700}
+
+/* Encabezado de bloque */
+.cab{padding:var(--pad) 0 clamp(28px,3.5vw,44px)}
+.cab .lead{margin-top:14px;max-width:46em}
+h2.cond{font-size:clamp(28px,3.6vw,46px);text-wrap:balance}
+
+/* 2 · Qué vamos a hacer */
+.pasos{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.pasos li{padding:22px 20px 28px 0}
+.pasos li+li{padding-left:20px;border-left:1px solid var(--ink)}
+.pasos b{display:block;font:900 clamp(32px,3.2vw,42px)/.9 var(--sans);font-stretch:condensed;letter-spacing:-.02em;margin-bottom:18px}
+.pasos span{font-size:16px;line-height:1.4;font-weight:700;display:block;max-width:15em}
+.cierre{border-top:1px solid var(--ink);padding:28px 0 var(--pad)}
+.cierre .micro{margin-bottom:10px}
+.cierre .lead{max-width:48em}
+.cierre strong{background:var(--chrome);padding:0 .15em}
+
+/* 3 · Plan Objetivo */
+.tool{background:var(--signal)}
+.tool .wrap{padding-top:var(--pad);padding-bottom:var(--pad)}
+.tool h2{margin-bottom:22px}
+.tool__grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(40px,6vw,96px);align-items:center}
+.tool h2 mark{background:var(--ink);color:var(--signal)}
+.etapas{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin:32px 0}
+.etapas li{padding:20px 12px 22px 0}
+.etapas li+li{padding-left:16px;border-left:1px solid var(--ink)}
+.etapas b{display:block;font:900 clamp(36px,3.6vw,48px)/.9 var(--sans);font-stretch:condensed;letter-spacing:-.02em}
+.etapas span{display:block;margin-top:14px;font-weight:700;font-size:clamp(16px,1.4vw,19px);line-height:1.2}
+.tool__acc{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.movil{justify-self:end;width:clamp(240px,24vw,300px);border:8px solid var(--ink);border-radius:32px;overflow:hidden;background:var(--ink);aspect-ratio:9/16}
+.movil video{width:100%;height:100%;object-fit:cover}
+
+/* 4 · Quién te acompaña */
+.eve{background:var(--hazard)}
+.eve .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);padding-top:var(--pad);padding-bottom:var(--pad);align-items:center}
+.eve figure img{aspect-ratio:4/3;object-fit:cover;object-position:62% 50%;width:100%;height:auto}
+.eve h2{margin-bottom:22px}
+.eve .btn:hover{background:var(--paper);color:var(--ink)}
+.eve .lema{font-size:clamp(22px,2.4vw,30px);margin:28px 0}
+
+/* 5 · Formulario */
+.insc{background:var(--paper)}
+.insc .cab h2 mark{background:none;color:inherit;padding:0;margin:0}
+form{border-top:1px solid var(--ink);padding-bottom:var(--pad)}
+.campo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(10px,4vw,64px);padding:22px 0;border-bottom:1px solid var(--rule)}
+.campo>label,.campo legend{font-size:16px;line-height:1.35;font-weight:700;padding:0;float:left}
+.campo fieldset{border:0;display:contents}
+.req{color:var(--hazard)}
+.ayuda{display:block;margin-top:6px;color:var(--muted);font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+input,textarea,select{font:inherit;color:inherit}
+.linea{width:100%;border:0;border-bottom:1.5px solid var(--ink);background:transparent;padding:6px 0 8px;font-size:16px;outline:0;border-radius:0}
+.linea:focus{border-bottom-width:3px;padding-bottom:6.5px}
+textarea.linea{resize:vertical;min-height:72px;line-height:1.5}
+::placeholder{color:#8a8a8a}
+.opciones{display:grid;gap:8px}
+.opciones label{position:relative;cursor:pointer}
+.opciones input{position:absolute;opacity:0;width:1px;height:1px}
+.opciones span{display:flex;align-items:center;gap:12px;border:1px solid var(--ink);padding:10px 14px;font-weight:500;font-size:15px;line-height:1.35;transition:background .15s}
+.opciones span::before{content:'';flex:none;width:14px;height:14px;border:1.5px solid var(--ink);border-radius:50%}
+.opciones label:hover span{background:var(--chrome)}
+.opciones input:checked+span{background:var(--ink);color:var(--paper);font-weight:700}
+.opciones input:checked+span::before{border-color:var(--paper);box-shadow:inset 0 0 0 3px var(--ink),inset 0 0 0 8px var(--paper)}
+.opciones input:focus-visible+span{outline:3px solid var(--hazard);outline-offset:2px}
+.otro{margin-top:6px;display:none}
+.otro.-ver{display:block}
+.falta{display:none;margin-top:8px;font-weight:700;color:var(--hazard);font-size:14px}
+.campo.-falta .falta{display:block}
+.campo.-falta>label,.campo.-falta legend{color:var(--hazard)}
+.consent{padding:22px 0;border-bottom:1px solid var(--ink);display:grid;gap:14px}
+.caja{display:flex;align-items:flex-start;gap:12px;cursor:pointer;font-size:14px;line-height:1.45;position:relative;max-width:52em}
+.caja input{position:absolute;opacity:0;width:1px;height:1px}
+.caja i{flex:none;width:20px;height:20px;border:1.5px solid var(--ink);display:grid;place-items:center;transition:background .15s;background:var(--paper)}
+.caja:hover i{background:var(--chrome)}
+.caja input:checked+i{background:var(--ink)}
+.caja input:checked+i::after{content:'';width:9px;height:5px;border:solid var(--paper);border-width:0 0 2px 2px;transform:translateY(-1px) rotate(-45deg)}
+.caja input:focus-visible+i{outline:3px solid var(--hazard);outline-offset:2px}
+.caja a{font-weight:700;text-underline-offset:3px}
+.consent.-falta .caja.-req{color:var(--hazard)}
+.consent .falta{margin:0 0 0 32px}
+.consent.-falta .falta{display:block}
+.enviar{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;padding-top:26px}
+.enviar .btn[disabled]{opacity:.55;cursor:wait}
+.aviso{font-weight:700;color:var(--hazard);font-size:14px}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* Confirmación */
+.listo{display:none;position:fixed;inset:0;z-index:60;background:var(--signal);overflow-y:auto;flex-direction:column}
+.listo.-ver{display:flex}
+html.-listo{overflow:hidden}
+.listo__top{flex:none;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--g)}
+.listo__top img{height:22px;width:auto}
+.listo__cerrar{background:none;border:0;cursor:pointer;font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);padding:10px 0}
+.listo__cerrar:hover{text-decoration:underline}
+.listo__in{flex:1;display:flex;align-items:center;width:100%;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(56px,8vw,112px)}
+.listo h2{font-size:clamp(40px,6vw,80px);line-height:1.02}
+.listo .lead{margin-top:20px;max-width:36em}
+.listo .lead+.lead{margin-top:10px}
+.spam{display:flex;gap:14px;align-items:flex-start;max-width:36em;margin-top:22px;background:var(--chrome);color:var(--ink);padding:16px 20px;font-size:clamp(16px,1.3vw,18px);line-height:1.45;box-shadow:6px 6px 0 var(--ink)}
+.spam b{font-weight:800}
+.spam span:first-child{flex:none;font-size:22px;line-height:1.1}
+.listo__acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hecho{display:none;background:var(--signal);padding:22px 24px;margin-bottom:var(--pad);font-weight:700}
+.hecho.-ver{display:block}
+
+/* Pie */
+footer{background:var(--ink);color:var(--paper)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;padding-top:28px;padding-bottom:28px}
+footer img{height:20px;width:auto;filter:invert(1)}
+footer nav{display:flex;flex-wrap:wrap;gap:10px 24px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* Barra fija en el celular */
+.fijo{display:none}
+
+@media (max-width:900px){
+  .hero,.tool__grid,.eve .wrap,.campo{grid-template-columns:1fr}
+  .hero{min-height:0}
+  .hero__txt{padding:40px var(--g) 48px}
+  .hero__foto{min-height:0;aspect-ratio:4/3}
+  .movil{justify-self:center}
+  .pasos{grid-template-columns:1fr 1fr}
+  .pasos li:nth-child(3){padding-left:0;border-left:0}
+  .pasos li:nth-child(n+3){border-top:1px solid var(--ink)}
+  .campo{gap:10px}
+}
+@media (max-width:600px){
+  .top a.micro{display:none}
+  .hero h1{font-size:clamp(28px,8.6vw,40px)}
+  .datos div{grid-template-columns:80px 1fr;gap:12px}
+  .datos dd{font-size:13px}
+  .hero__cta .btn,.enviar .btn,.listo__acc .btn{width:100%;justify-content:center}
+  .pasos{grid-template-columns:1fr}
+  .pasos li,.pasos li+li{padding:16px 0 18px;border-left:0;display:grid;grid-template-columns:48px 1fr;gap:10px;align-items:baseline}
+  .pasos li+li{border-top:1px solid var(--ink)}
+  .pasos b{font-size:28px;margin:0}
+  .etapas{grid-template-columns:1fr}
+  .etapas li,.etapas li+li{display:flex;gap:16px;align-items:baseline;padding:12px 0;border-left:0}
+  .etapas li+li{border-top:1px solid var(--ink)}
+  .etapas b{font-size:28px;width:24px}
+  .etapas span{font-size:17px}
+  .etapas span{margin:0}
+  .movil{width:min(64%,240px)}
+  .hero__foto{aspect-ratio:4/3}
+  .fijo{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);color:var(--paper);text-decoration:none;justify-content:space-between;align-items:center;padding:14px 16px calc(14px + env(safe-area-inset-bottom));font:700 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;transform:translateY(110%);transition:transform .3s var(--ease)}
+  .fijo.-ver{transform:none}
+  footer{padding-bottom:56px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.campo select.linea{appearance:none;-webkit-appearance:none;cursor:pointer;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23212121' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 4px center;padding-right:22px}
+.campo select.linea:disabled{opacity:.55;cursor:default}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a href="https://soyevelyna.com" aria-label="EvelynA"><img src="img/evelyna-logotipo.svg" alt="EvelynA" width="77" height="22"></a>
+  <a class="micro" href="#inscripcion">Ver el taller gratis</a>
+</header>
+
+<main>
+
+<!-- 1 · Portada -->
+<section class="hero">
+  <div class="hero__txt">
+    <p class="micro kicker">Taller gratuito · Grabación</p>
+    <h1 class="cond"><span>Mirá el taller gratis.</span> <mark>Y poné en marcha tu meta.</mark></h1>
+    <p class="lead">Dejá tus datos y te mando la grabación del taller. En <b>40 minutos</b> vas a transformar una meta pendiente en un <b>plan de acción concreto</b>, con Plan Objetivo, mi herramienta online y gratuita.</p>
+    <div class="hero__cta">
+      <a class="btn" href="#inscripcion">Quiero ver el taller</a>
+      <span class="micro">Online · Gratis · A tu ritmo</span>
+    </div>
+  </div>
+  <figure class="hero__foto"><img src="img/eve-portada-4.jpg" alt="Eve Abrahan pegando notas adhesivas de colores en la ventana" width="1800" height="1201"></figure>
+</section>
+
+<section class="insc" id="inscripcion">
+  <div class="wrap">
+    <div class="cab">
+      <h2 class="cond">Recibí la grabación <mark>gratis</mark></h2>
+      <p class="lead">Completá tus datos y te llega el link por email.</p>
+    </div>
+
+    <form id="form" novalidate>
+      <div class="campo" data-req="nombre">
+        <label for="nombre">Nombre <span class="req">*</span></label>
+        <div>
+          <input class="linea" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre">
+          <p class="falta">Escribí tu nombre.</p>
+        </div>
+      </div>
+
+      <div class="campo" data-req="email">
+        <label for="email">Email <span class="req">*</span><span class="ayuda">Ahí te llega el link</span></label>
+        <div>
+          <input class="linea" id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="tu@email.com">
+          <p class="falta">Escribí un email válido.</p>
+        </div>
+      </div>
+
+      <div class="campo" data-req="negocio">
+        <label for="negocio">Nombre de tu negocio o proyecto <span class="req">*</span><span class="ayuda">Si todavía no tiene nombre, contame la idea</span></label>
+        <div>
+          <input class="linea" id="negocio" name="negocio" autocomplete="organization" placeholder="Cómo se llama">
+          <p class="falta">Escribí el nombre de tu negocio o proyecto.</p>
+        </div>
+      </div>
+
+      <div class="campo" data-req="pais">
+        <label for="pais">País <span class="req">*</span></label>
+        <div>
+          <select class="linea" id="pais" name="pais" disabled><option value="">Cargando países…</option></select>
+          <p class="falta">Elegí tu país.</p>
+        </div>
+      </div>
+
+      <div class="campo" data-req="region">
+        <label for="region">Región o provincia <span class="req">*</span></label>
+        <div>
+          <select class="linea" id="region" name="region" disabled><option value="">Elegí un país primero</option></select>
+          <p class="falta">Elegí tu región o provincia.</p>
+        </div>
+      </div>
+
+      <div class="campo" data-req="momento">
+        <fieldset>
+          <legend>¿En qué momento está tu negocio? <span class="req">*</span></legend>
+          <div>
+            <div class="opciones">
+              <label><input type="radio" name="momento" value="Tengo una idea, todavía no empecé"><span>Tengo una idea, todavía no empecé</span></label>
+              <label><input type="radio" name="momento" value="Estoy empezando a emprender"><span>Estoy empezando a emprender</span></label>
+              <label><input type="radio" name="momento" value="Está en funcionamiento, trabajo por mi cuenta"><span>Está en funcionamiento, trabajo por mi cuenta</span></label>
+              <label><input type="radio" name="momento" value="Tengo un negocio con equipo"><span>Tengo un negocio con equipo</span></label>
+            </div>
+            <p class="falta">Elegí una opción.</p>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="campo" data-req="necesidad">
+        <fieldset>
+          <legend>¿Qué necesitás resolver hoy en tu negocio? <span class="req">*</span></legend>
+          <div>
+            <div class="opciones">
+              <label><input type="radio" name="necesidad" value="Ordenar mi negocio y mis prioridades"><span>Ordenar mi negocio y mis prioridades</span></label>
+              <label><input type="radio" name="necesidad" value="Lanzar una idea, servicio o proyecto"><span>Lanzar una idea, servicio o proyecto</span></label>
+              <label><input type="radio" name="necesidad" value="Mejorar mi marketing y comunicación"><span>Mejorar mi marketing y comunicación</span></label>
+              <label><input type="radio" name="necesidad" value="Conseguir más clientes o aumentar ventas"><span>Conseguir más clientes o aumentar ventas</span></label>
+              <label><input type="radio" name="necesidad" value="Organizar mejor el trabajo y la ejecución"><span>Organizar mejor el trabajo y la ejecución</span></label>
+              <label><input type="radio" name="necesidad" value="Otro"><span>Otro</span></label>
+            </div>
+            <input class="linea otro" id="necesidad_otro" name="necesidad_otro" placeholder="Contame cuál" aria-label="Otra necesidad">
+            <p class="falta">Elegí una opción y, si es «Otro», contame cuál.</p>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="campo" data-req="meta">
+        <label for="meta">¿Qué meta te gustaría concretar? <span class="req">*</span></label>
+        <div>
+          <textarea class="linea" id="meta" name="meta" rows="3" placeholder="Eso que tenés pendiente"></textarea>
+          <p class="falta">Contame qué meta te gustaría concretar.</p>
+        </div>
+      </div>
+
+      <div class="consent" data-req="acepta_datos">
+        <label class="caja -req"><input type="checkbox" name="acepta_datos"><i></i><span>Acepto el tratamiento de mis datos para recibir la grabación del taller e información relacionada, según la <a href="https://soyevelyna.com/politica-de-privacidad/" target="_blank" rel="noopener">política de privacidad</a>. <span class="req">*</span></span></label>
+        <p class="falta">Necesitamos tu aceptación para enviarte la grabación.</p>
+        <label class="caja"><input type="checkbox" name="acepta_novedades"><i></i><span>Quiero recibir novedades, herramientas y propuestas de EvelynA por email. <span style="color:var(--muted)">(Opcional)</span></span></label>
+      </div>
+
+      <div class="trampa" aria-hidden="true"><label>No completar <input name="web" tabindex="-1" autocomplete="off"></label></div>
+
+      <div class="enviar">
+        <button class="btn" type="submit">Quiero ver el taller</button>
+        <p class="aviso" id="aviso" role="alert" hidden></p>
+      </div>
+    </form>
+
+    <p class="hecho" id="hecho">Listo: te llega el link de la grabación por email.</p>
+    </div>
+</section>
+
+</main>
+
+<!-- Confirmación a pantalla completa -->
+<div class="listo" id="listo" role="dialog" aria-modal="true" aria-labelledby="listo-t" tabindex="-1">
+  <div class="listo__top">
+    <img src="img/evelyna-logotipo.svg" alt="EvelynA" width="77" height="22">
+    <button class="listo__cerrar" type="button" id="cerrar">Volver a la página ✕</button>
+  </div>
+  <div class="listo__in">
+    <div class="wrap">
+      <p class="micro kicker">Taller gratuito · Grabación</p>
+      <h2 class="cond" id="listo-t">¡Listo!</h2>
+      <p class="lead">Te enviamos el link de la grabación por email. Y si querés, podés empezar a verla ahora mismo.</p>
+      <p class="spam"><span aria-hidden="true">⚠️</span><span><b>¿No lo ves en tu bandeja de entrada? Revisá la carpeta de SPAM o PROMOCIONES</b> y marcalo como «No es spam», así te llegan los próximos emails.</span></p>
+      <div class="listo__acc">
+        <a class="btn" href="https://youtu.be/rQt67aTGH9s" target="_blank" rel="noopener" data-evento="ver_grabacion">Ver el taller ahora</a>
+        <a class="btn -borde" href="https://productos.soyevelyna.com/planobjetivo" target="_blank" rel="noopener" data-evento="explorar_plan_objetivo">Abrir Plan Objetivo</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <a href="https://soyevelyna.com" aria-label="EvelynA"><img src="img/evelyna-logotipo.svg" alt="EvelynA" width="77" height="22"></a>
+    <nav class="micro">
+      <a href="https://soyevelyna.com">soyevelyna.com</a>
+      <a href="https://productos.soyevelyna.com/planobjetivo">Plan Objetivo</a>
+      <a href="https://soyevelyna.com/politica-de-privacidad/">Política de privacidad</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="fijo" id="fijo" href="#inscripcion"><span>Ver el taller gratis</span><span>40 min →</span></a>
+
+<script>
+/* ENDPOINT: URL /exec de la aplicación web de Apps Script (apps-script/Code.gs).
+   Vacío = modo prueba: no guarda nada y muestra la confirmación igual. */
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbyUNiBRxa39NpCbrE0GswM02Vog7g_o9ylHXXKDX-eAuRdK4-cnFCL9GbN1VduznnZF/exec';
+
+(function () {
+  const form = document.getElementById('form');
+  const aviso = document.getElementById('aviso');
+  const listo = document.getElementById('listo');
+  const boton = form.querySelector('button[type=submit]');
+  const otro = document.getElementById('necesidad_otro');
+  const params = new URLSearchParams(location.search);
+
+  // País y región (lista del sitio)
+  const pais = document.getElementById('pais');
+  const region = document.getElementById('region');
+  let GEO = null; const codigo = {};
+  function regiones() {
+    const lista = (GEO && codigo[pais.value]) ? (GEO.regions[codigo[pais.value]] || []) : [];
+    region.innerHTML = '';
+    if (!pais.value) { region.appendChild(new Option('Elegí un país primero', '')); region.disabled = true; }
+    else if (lista.length) {
+      region.appendChild(new Option('Elegí una opción', ''));
+      lista.forEach(function (n) { region.appendChild(new Option(n, n)); });
+      region.disabled = false;
+    } else { region.appendChild(new Option('No aplica', 'No aplica')); region.disabled = true; }
+  }
+  pais.addEventListener('change', regiones);
+  fetch('/wp-json/evelyna/v1/geo').then(function (r) { return r.json(); }).then(function (d) {
+    GEO = d;
+    pais.innerHTML = '';
+    pais.appendChild(new Option('Elegí una opción', ''));
+    d.countries.forEach(function (c) { pais.appendChild(new Option(c[1], c[1])); codigo[c[1]] = c[0]; });
+    pais.disabled = false;
+    regiones();
+  }).catch(function () {
+    pais.replaceWith(Object.assign(document.createElement('input'), { className: 'linea', id: 'pais', name: 'pais', placeholder: 'Tu país' }));
+    region.replaceWith(Object.assign(document.createElement('input'), { className: 'linea', id: 'region', name: 'region', placeholder: 'Tu región o provincia' }));
+  });
+
+  // Barra fija en el celular: aparece al pasar la portada, se esconde en el formulario
+  const fijo = document.getElementById('fijo');
+  const hero = document.querySelector('.hero');
+  const insc = document.getElementById('inscripcion');
+  let enHero = true, enForm = false;
+  const pinta = function () { fijo.classList.toggle('-ver', !enHero && !enForm); };
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { enHero = es[0].isIntersecting; pinta(); }).observe(hero);
+    new IntersectionObserver(function (es) { enForm = es[0].isIntersecting; pinta(); }, { rootMargin: '0px 0px -30% 0px' }).observe(insc);
+  }
+
+  // Cerrar la confirmación
+  function cerrar() {
+    listo.classList.remove('-ver');
+    document.documentElement.classList.remove('-listo');
+    document.getElementById('hecho').scrollIntoView({ block: 'center' });
+  }
+  document.getElementById('cerrar').addEventListener('click', cerrar);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && listo.classList.contains('-ver')) cerrar(); });
+
+  form.addEventListener('change', function (e) {
+    if (e.target.name === 'necesidad') {
+      otro.classList.toggle('-ver', e.target.value === 'Otro');
+      if (e.target.value === 'Otro') otro.focus();
+    }
+    const bloque = e.target.closest('[data-req]');
+    if (bloque) bloque.classList.remove('-falta');
+  });
+  form.addEventListener('input', function (e) {
+    const bloque = e.target.closest('[data-req]');
+    if (bloque) bloque.classList.remove('-falta');
+  });
+
+  function valor(n) {
+    const el = form.elements[n];
+    if (!el) return '';
+    if (el.type === 'checkbox') return el.checked;
+    return (el.value || '').trim();
+  }
+
+  function valida() {
+    const faltan = [];
+    const chequeo = {
+      nombre: valor('nombre').length > 0,
+      email: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(valor('email')),
+      negocio: valor('negocio').length > 0,
+      pais: valor('pais').length > 0,
+      region: valor('region').length > 0,
+      momento: !!valor('momento'),
+      necesidad: !!valor('necesidad') && (valor('necesidad') !== 'Otro' || valor('necesidad_otro').length > 0),
+      meta: valor('meta').length > 0,
+      acepta_datos: valor('acepta_datos') === true
+    };
+    Object.keys(chequeo).forEach(function (k) {
+      const b = form.querySelector('[data-req="' + k + '"]');
+      b.classList.toggle('-falta', !chequeo[k]);
+      if (!chequeo[k]) faltan.push(b);
+    });
+    return faltan;
+  }
+
+  function fuente() {
+    if (params.get('utm_source')) return params.get('utm_source');
+    if (params.get('f')) return params.get('f');
+    try { if (document.referrer) { const h = new URL(document.referrer).hostname; if (h !== location.hostname) return h; } } catch (e) {}
+    return 'directo';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    aviso.hidden = true;
+    if (valor('web')) return; // bots
+    const faltan = valida();
+    if (faltan.length) {
+      faltan[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const f = faltan[0].querySelector('input, textarea, select');
+      if (f) setTimeout(function () { f.focus({ preventScroll: true }); }, 350);
+      return;
+    }
+
+    const datos = {
+      origen: 'taller-grabacion',
+      nombre: valor('nombre'),
+      email: valor('email').toLowerCase(),
+      nombreNegocio: valor('negocio'),
+      pais: valor('pais'),
+      region: valor('region'),
+      tipoNegocio: valor('momento'),
+      temas: valor('necesidad') === 'Otro' ? 'Otro: ' + valor('necesidad_otro') : valor('necesidad'),
+      meta: valor('meta'),
+      novedades: valor('acepta_novedades') ? 'Sí' : 'No',
+      fuente: fuente(),
+      pagina: location.href.split('#')[0]
+    };
+
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+
+    const envio = ENDPOINT
+      ? fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(datos) })
+          .then(function (r) { return r.json(); })
+          .then(function (r) { if (!r.ok) throw new Error(r.error || 'Error'); })
+      : (console.info('[modo prueba] inscripción:', datos), Promise.resolve());
+
+    envio.then(function () {
+      form.hidden = true;
+      document.getElementById('hecho').classList.add('-ver');
+      listo.classList.add('-ver');
+      document.documentElement.classList.add('-listo');
+      listo.scrollTop = 0;
+      listo.focus({ preventScroll: true });
+    }).catch(function () {
+      boton.disabled = false;
+      boton.textContent = 'Quiero ver el taller';
+      aviso.textContent = 'No se pudo enviar. Revisá tu conexión y probá de nuevo; si sigue fallando, escribime a hola@soyevelyna.com.';
+      aviso.hidden = false;
+    });
+  });
+})();
+</script>
+</body>
+</html>
